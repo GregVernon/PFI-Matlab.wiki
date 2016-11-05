@@ -1,1 +1,1 @@
-Welcome to the PFI----Matlab wiki!
+Welcome to the PFI-Matlab wiki!
